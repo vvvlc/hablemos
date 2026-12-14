@@ -2,7 +2,7 @@
 
 Jednoduchá webová aplikace pro trénink španělské konverzace (pro Čechy). Bez instalace a bez serveru – čisté HTML/CSS/JS.
 
-- **Ráno ☀️ / Večer 🌙** – věty a mini-dialogy podle části dne (aplikace nabídne tu aktuální).
+- **Ráno ☀️ / Večer 🌙** (aplikace nabídne aktuální) a témata **Restaurace, Cestování, Práce**.
 - **Věty** – česky → řekni španělsky → ukaž řešení → označ „Umím / Zopakovat“. Neznámé věty se zobrazují dříve.
 - **Mini-dialog** – aplikace nahlas „položí“ otázku, odpovíte nahlas a porovnáte se vzorem.
 - Přehrávání výslovnosti (Web Speech API) a volitelné rozpoznávání řeči (Chrome).

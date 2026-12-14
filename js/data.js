@@ -70,3 +70,72 @@ window.SESSIONS = {
     ]
   }
 };
+
+Object.assign(window.SESSIONS, {
+  restaurant: {
+    title: "Restaurace", icon: "🍽️", sub: "Objednání, platba, stížnost",
+    phrases: [
+      { es: "Una mesa para dos, por favor.", cs: "Stůl pro dva, prosím." },
+      { es: "¿Nos puede traer la carta?", cs: "Můžete nám přinést jídelní lístek?" },
+      { es: "¿Qué me recomienda?", cs: "Co mi doporučíte?" },
+      { es: "Voy a tomar el menú del día.", cs: "Dám si denní menu." },
+      { es: "Para beber, agua sin gas, por favor.", cs: "K pití neperlivou vodu, prosím." },
+      { es: "Soy alérgico a los frutos secos.", cs: "Jsem alergický na ořechy." },
+      { es: "¿Tiene opciones vegetarianas?", cs: "Máte vegetariánská jídla?" },
+      { es: "La carne, poco hecha, por favor.", cs: "Maso málo propečené, prosím." },
+      { es: "Perdone, esto no es lo que pedí.", cs: "Promiňte, tohle jsem si neobjednal." },
+      { es: "Estaba todo muy rico.", cs: "Všechno bylo moc dobré." },
+      { es: "¿Nos trae la cuenta, por favor?", cs: "Přinesete nám účet, prosím?" },
+      { es: "¿Se puede pagar con tarjeta?", cs: "Dá se platit kartou?" }
+    ],
+    dialogs: [
+      { q: "Buenas tardes, ¿qué van a tomar?", a: "Yo voy a tomar la sopa y de segundo, pescado.", cs: "Co si dáte? – Polévku a jako hlavní chod rybu." },
+      { q: "¿Algo de beber?", a: "Una cerveza y un agua sin gas, por favor.", cs: "Něco k pití? – Pivo a neperlivou vodu." },
+      { q: "¿Desean postre o café?", a: "Un café solo y la cuenta, por favor.", cs: "Dezert nebo kávu? – Černou kávu a účet." }
+    ]
+  },
+  travel: {
+    title: "Cestování", icon: "✈️", sub: "Letiště, hotel, orientace",
+    phrases: [
+      { es: "¿Dónde está la estación de tren?", cs: "Kde je nádraží?" },
+      { es: "Un billete de ida y vuelta a Madrid, por favor.", cs: "Zpáteční jízdenku do Madridu, prosím." },
+      { es: "¿De qué andén sale el tren?", cs: "Z kterého nástupiště jede vlak?" },
+      { es: "Tengo una reserva a nombre de Novák.", cs: "Mám rezervaci na jméno Novák." },
+      { es: "¿A qué hora es el desayuno?", cs: "V kolik je snídaně?" },
+      { es: "¿Podría ayudarme? Me he perdido.", cs: "Mohl byste mi pomoct? Ztratil jsem se." },
+      { es: "¿Está lejos de aquí?", cs: "Je to odsud daleko?" },
+      { es: "Siga todo recto y gire a la izquierda.", cs: "Jděte rovně a zahněte vlevo." },
+      { es: "¿Cuánto cuesta una habitación doble?", cs: "Kolik stojí dvoulůžkový pokoj?" },
+      { es: "Mi maleta no ha llegado.", cs: "Můj kufr nepřišel." },
+      { es: "¿Hablas inglés?", cs: "Mluvíš anglicky?" },
+      { es: "Hablo un poco de español.", cs: "Mluvím trochu španělsky." }
+    ],
+    dialogs: [
+      { q: "Buenas tardes, ¿en qué puedo ayudarle?", a: "Tengo una reserva para tres noches a nombre de Novák.", cs: "Mám rezervaci na tři noci na jméno Novák." },
+      { q: "¿Adónde va usted?", a: "Voy al centro. ¿Cómo puedo llegar?", cs: "Jedu do centra. Jak se tam dostanu?" },
+      { q: "¿Desea billete sencillo o de ida y vuelta?", a: "De ida y vuelta, por favor. ¿Cuánto cuesta?", cs: "Zpáteční, prosím. Kolik to stojí?" }
+    ]
+  },
+  work: {
+    title: "Práce", icon: "💼", sub: "Schůzky, e-maily, kolegové",
+    phrases: [
+      { es: "Encantado de conocerle.", cs: "Těší mě." },
+      { es: "¿Podemos programar una reunión para mañana?", cs: "Můžeme domluvit schůzku na zítra?" },
+      { es: "Le envío el informe por correo.", cs: "Posílám vám zprávu e-mailem." },
+      { es: "Perdone, no he entendido. ¿Puede repetirlo?", cs: "Promiňte, nerozuměl jsem. Můžete to zopakovat?" },
+      { es: "¿Puede hablar más despacio, por favor?", cs: "Můžete mluvit pomaleji, prosím?" },
+      { es: "Estoy de acuerdo con usted.", cs: "Souhlasím s vámi." },
+      { es: "Tengo una pregunta sobre el proyecto.", cs: "Mám otázku k projektu." },
+      { es: "El plazo de entrega es el viernes.", cs: "Termín dodání je v pátek." },
+      { es: "Voy a hacer un resumen.", cs: "Udělám shrnutí." },
+      { es: "Le llamo más tarde.", cs: "Zavolám vám později." },
+      { es: "Gracias por su tiempo.", cs: "Děkuji za váš čas." },
+      { es: "Quedo a su disposición.", cs: "Jsem vám k dispozici." }
+    ],
+    dialogs: [
+      { q: "¿Cuándo puede estar listo el informe?", a: "Estará listo el viernes por la mañana.", cs: "Kdy bude zpráva hotová? – V pátek ráno." },
+      { q: "¿Tiene alguna pregunta?", a: "Sí, tengo una pregunta sobre el plazo de entrega.", cs: "Máte otázku? – Ano, k termínu dodání." },
+      { q: "¿Podemos vernos el martes?", a: "El martes me va bien. ¿A las diez?", cs: "Sejdeme se v úterý? – Úterý mi vyhovuje. V deset?" }
+    ]
+  }
+});
