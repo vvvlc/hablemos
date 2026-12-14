@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hablemos – trénink španělské konverzace</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1>Hablemos <span>🇪🇸</span></h1>
+    <p id="streak"></p>
+  </header>
+
+  <section id="home">
+    <p class="hint">Vyberte část dne. Doporučení: <b id="suggest"></b></p>
+    <div id="sessions"></div>
+  </section>
+
+  <section id="modes" hidden>
+    <button class="back" data-go="home">← Zpět</button>
+    <h2 id="sessionTitle"></h2>
+    <button class="big" data-mode="cards">🗂️ Věty (česky → španělsky)</button>
+    <button class="big" data-mode="dialog">💬 Mini-dialog (odpovídej nahlas)</button>
+  </section>
+
+  <section id="practice" hidden>
+    <button class="back" data-go="modes">← Zpět</button>
+    <div class="progress"><div id="bar"></div></div>
+    <div class="card">
+      <small id="label"></small>
+      <p id="prompt"></p>
+      <p id="answer" hidden></p>
+      <p id="heard" class="heard"></p>
+    </div>
+    <div class="row">
+      <button id="speak">🔊 Přehrát</button>
+      <button id="mic">🎤 Říct</button>
+      <button id="reveal" class="primary">Ukázat</button>
+    </div>
+    <div class="row" id="grade" hidden>
+      <button id="again">🔁 Zopakovat</button>
+      <button id="good" class="primary">✅ Umím</button>
+    </div>
+  </section>
+
+  <section id="done" hidden>
+    <h2>Hotovo! 🎉</h2>
+    <p id="summary"></p>
+    <button class="big" data-go="home">Na začátek</button>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
